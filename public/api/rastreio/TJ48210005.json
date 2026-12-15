@@ -1,0 +1,55 @@
+{
+  "codigo": "TJ48210005",
+  "previsaoEmDias": -1,
+  "rota": [
+    {
+      "nome": "Centro de distribuição Cajamar",
+      "cidade": "Cajamar",
+      "uf": "SP",
+      "lat": -23.356,
+      "lon": -46.877
+    },
+    {
+      "nome": "Centro de distribuição Rio de Janeiro",
+      "cidade": "Rio de Janeiro",
+      "uf": "RJ",
+      "lat": -22.907,
+      "lon": -43.173
+    },
+    {
+      "nome": "Entrega em Niterói",
+      "cidade": "Niterói",
+      "uf": "RJ",
+      "lat": -22.883,
+      "lon": -43.104
+    }
+  ],
+  "eventos": [
+    {
+      "tipo": "postado",
+      "parada": 0,
+      "horasAtras": 70
+    },
+    {
+      "tipo": "transferencia",
+      "parada": 0,
+      "horasAtras": 62
+    },
+    {
+      "tipo": "chegou",
+      "parada": 1,
+      "horasAtras": 40
+    },
+    {
+      "tipo": "saiu",
+      "parada": 2,
+      "horasAtras": 26
+    },
+    {
+      "tipo": "entregue",
+      "parada": 2,
+      "horasAtras": 21,
+      "recebedor": "Porteiro do prédio"
+    }
+  ]
+}

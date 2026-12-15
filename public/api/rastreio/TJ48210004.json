@@ -1,0 +1,49 @@
+{
+  "codigo": "TJ48210004",
+  "previsaoEmDias": -2,
+  "rota": [
+    {
+      "nome": "Centro de distribuição Cajamar",
+      "cidade": "Cajamar",
+      "uf": "SP",
+      "lat": -23.356,
+      "lon": -46.877
+    },
+    {
+      "nome": "Centro de distribuição Salvador",
+      "cidade": "Salvador",
+      "uf": "BA",
+      "lat": -12.971,
+      "lon": -38.501
+    },
+    {
+      "nome": "Entrega em Recife",
+      "cidade": "Recife",
+      "uf": "PE",
+      "lat": -8.047,
+      "lon": -34.877
+    }
+  ],
+  "eventos": [
+    {
+      "tipo": "postado",
+      "parada": 0,
+      "horasAtras": 150
+    },
+    {
+      "tipo": "transferencia",
+      "parada": 0,
+      "horasAtras": 140
+    },
+    {
+      "tipo": "chegou",
+      "parada": 1,
+      "horasAtras": 80
+    },
+    {
+      "tipo": "atraso",
+      "parada": 1,
+      "horasAtras": 30
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "codigo": "TJ48210002",
+  "previsaoEmDias": 0,
+  "rota": [
+    {
+      "nome": "Centro de distribuição Cajamar",
+      "cidade": "Cajamar",
+      "uf": "SP",
+      "lat": -23.356,
+      "lon": -46.877
+    },
+    {
+      "nome": "Centro de distribuição Contagem",
+      "cidade": "Contagem",
+      "uf": "MG",
+      "lat": -19.932,
+      "lon": -44.054
+    },
+    {
+      "nome": "Entrega em Belo Horizonte",
+      "cidade": "Belo Horizonte",
+      "uf": "MG",
+      "lat": -19.917,
+      "lon": -43.934
+    }
+  ],
+  "eventos": [
+    {
+      "tipo": "postado",
+      "parada": 0,
+      "horasAtras": 50
+    },
+    {
+      "tipo": "transferencia",
+      "parada": 0,
+      "horasAtras": 44
+    },
+    {
+      "tipo": "chegou",
+      "parada": 1,
+      "horasAtras": 20
+    },
+    {
+      "tipo": "saiu",
+      "parada": 2,
+      "horasAtras": 2
+    }
+  ]
+}

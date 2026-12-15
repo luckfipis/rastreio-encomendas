@@ -1,0 +1,47 @@
+{
+  "codigo": "TJ48210003",
+  "previsaoEmDias": -1,
+  "rota": [
+    {
+      "nome": "Centro de distribuição Cajamar",
+      "cidade": "Cajamar",
+      "uf": "SP",
+      "lat": -23.356,
+      "lon": -46.877
+    },
+    {
+      "nome": "Entrega em Campinas",
+      "cidade": "Campinas",
+      "uf": "SP",
+      "lat": -22.906,
+      "lon": -47.061
+    }
+  ],
+  "eventos": [
+    {
+      "tipo": "postado",
+      "parada": 0,
+      "horasAtras": 40
+    },
+    {
+      "tipo": "transferencia",
+      "parada": 0,
+      "horasAtras": 30
+    },
+    {
+      "tipo": "chegou",
+      "parada": 1,
+      "horasAtras": 26
+    },
+    {
+      "tipo": "saiu",
+      "parada": 1,
+      "horasAtras": 22
+    },
+    {
+      "tipo": "ausente",
+      "parada": 1,
+      "horasAtras": 18
+    }
+  ]
+}

@@ -20,7 +20,8 @@ export function Mapa({ rota, parada, entregue }: Props) {
     <MapContainer
       className="mapa"
       bounds={pontos}
-      boundsOptions={{ padding: [48, 48], maxZoom: 9 }}
+      // Margem maior embaixo, onde fica a legenda.
+      boundsOptions={{ paddingTopLeft: [48, 48], paddingBottomRight: [48, 100], maxZoom: 9 }}
       scrollWheelZoom={false}
     >
       <TileLayer

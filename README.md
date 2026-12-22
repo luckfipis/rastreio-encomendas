@@ -45,6 +45,10 @@ Cada falha tem uma mensagem própria:
 - **Testes com MSW.** As requisições são interceptadas nos testes com as mesmas respostas do site, além das falhas que não dá para provocar à mão.
 - **O código fica no endereço** (`#/TJ48210001`), para poder mandar o link para alguém.
 
+## Limites
+
+O prazo por CEP usa valores de exemplo. Ele pula fins de semana e feriados nacionais de data fixa, mas não os que mudam de data, como a Sexta-feira Santa, nem os locais.
+
 ## Como rodar
 
 ```bash

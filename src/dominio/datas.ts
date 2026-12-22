@@ -7,13 +7,21 @@ const inicioDoDia = (data: Date) =>
 export const diasEntre = (de: Date, ate: Date) =>
   Math.round((inicioDoDia(ate).getTime() - inicioDoDia(de).getTime()) / DIA)
 
+// Feriados nacionais de data fixa, em dia/mês. Os que mudam de data e os locais ficam de fora.
+const FERIADOS = ['1/1', '21/4', '1/5', '7/9', '12/10', '2/11', '15/11', '20/11', '25/12']
+
+function ehDiaUtil(data: Date): boolean {
+  const semana = data.getDay()
+  const feriado = FERIADOS.includes(`${data.getDate()}/${data.getMonth() + 1}`)
+  return semana !== 0 && semana !== 6 && !feriado
+}
+
 export function adicionarDiasUteis(data: Date, dias: number): Date {
   const resultado = inicioDoDia(data)
   let faltam = dias
   while (faltam > 0) {
     resultado.setDate(resultado.getDate() + 1)
-    const semana = resultado.getDay()
-    if (semana !== 0 && semana !== 6) faltam -= 1
+    if (ehDiaUtil(resultado)) faltam -= 1
   }
   return resultado
 }

@@ -31,3 +31,11 @@ it.each([
 ])('descreve %s como "%s"', (alvo, texto) => {
   expect(descreverDia(alvo, terca)).toBe(texto)
 })
+
+describe('feriados nacionais', () => {
+  it('não conta o Natal nem o Ano-Novo como dia útil', () => {
+    // De quarta, 23/12: quinta é útil, sexta é Natal.
+    expect(adicionarDiasUteis(dia(23), 2)).toEqual(dia(28, 0))
+    expect(adicionarDiasUteis(dia(31), 1)).toEqual(new Date(2027, 0, 4))
+  })
+})
